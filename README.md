@@ -30,7 +30,7 @@ jobs:
   gha-lint:
     permissions:
       contents: read
-    uses: zunoser/reusable-workflows/.github/workflows/gha-lint.yml@RELEASE_COMMIT_SHA # v1.3.0
+    uses: zunoser/reusable-workflows/.github/workflows/gha-lint.yml@RELEASE_COMMIT_SHA # v1.3.1
 ```
 
 Replace `RELEASE_COMMIT_SHA` with a full commit SHA from the

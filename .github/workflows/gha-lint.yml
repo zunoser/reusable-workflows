@@ -31,6 +31,7 @@ jobs:
         run: |
           bin="$RUNNER_TEMP/gh-actions-lock"
           curl --fail --location --silent --show-error \
+            --retry 5 --retry-all-errors \
             --output "$bin" \
             https://github.com/github/gh-actions-lock/releases/download/v0.5.1/linux-amd64
           printf '%s  %s\n' '94009f287cfcc046ff371824824c203a8a44c981ca2dac344052744897c29c3a' "$bin" |
@@ -51,6 +52,7 @@ jobs:
         run: |
           archive="$RUNNER_TEMP/pinact_linux_amd64.tar.gz"
           curl --fail --location --silent --show-error \
+            --retry 5 --retry-all-errors \
             --output "$archive" \
             https://github.com/suzuki-shunsuke/pinact/releases/download/v5.0.2/pinact_linux_amd64.tar.gz
           printf '%s  %s\n' '7f003d8f51e984c2264d2009d430e3e0e87ae404a0e2dc2a9a277b0f731bf5b7' "$archive" |
@@ -76,6 +78,7 @@ jobs:
         run: |
           archive="$RUNNER_TEMP/ghalint_1.6.0_linux_amd64.tar.gz"
           curl --fail --location --silent --show-error \
+            --retry 5 --retry-all-errors \
             --output "$archive" \
             https://github.com/suzuki-shunsuke/ghalint/releases/download/v1.6.0/ghalint_1.6.0_linux_amd64.tar.gz
           printf '%s  %s\n' 'eda1af79c1a4a31c2de5831cd1333ad582fa6fa72015f8e9c1c4525d550c1d35' "$archive" |

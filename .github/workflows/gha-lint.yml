@@ -70,7 +70,7 @@ jobs:
             "$pinact" run --check --verify-comment "${actions[@]}"
           fi
 
-      - uses: jdx/jactionlint@v2.6.0
+      - uses: jdx/jactionlint@v2.7.0
         with:
           profile: correctness
 
